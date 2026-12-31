@@ -1,12 +1,13 @@
 story_id,stakeholder,transcript_file,line
 US-01,مدیر خوابگاه,transcripts/manager.md,35
 US-01,دانشجوی ساکن,transcripts/resident.md,36
-US-01,card,,
+US-01,مدیر خوابگاه,transcripts/manager.md,47
 US-02,دانشجوی ساکن,transcripts/resident.md,38
 US-02,دانشجوی ساکن,transcripts/resident.md,40
 US-03,دانشجوی ساکن,transcripts/resident.md,38
 US-03,دانشجوی ساکن,transcripts/resident.md,48
 US-03,دانشجوی ساکن,transcripts/resident.md,50
+US-03,دانشجوی ساکن,transcripts/resident.md,46
 US-04,مدیر خوابگاه,transcripts/manager.md,35
 US-04,مدیر خوابگاه,transcripts/manager.md,47
 US-04,مدیر خوابگاه,transcripts/manager.md,49
@@ -29,6 +30,5 @@ US-08,تعمیرکار,transcripts/repairman.md,42
 US-08,تعمیرکار,transcripts/repairman.md,46
 US-09,تعمیرکار,transcripts/repairman.md,44
 US-10,دانشجوی ساکن,transcripts/resident.md,46
-US-11,card,,
 US-11,مدیر خوابگاه,transcripts/manager.md,37
 US-11,مدیر خوابگاه,transcripts/manager.md,45
