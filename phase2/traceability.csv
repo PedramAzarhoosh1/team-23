@@ -1,0 +1,34 @@
+story_id,stakeholder,transcript_file,line
+US-01,مدیر خوابگاه,transcripts/manager.md,35
+US-01,دانشجوی ساکن,transcripts/resident.md,36
+US-01,card,,
+US-02,دانشجوی ساکن,transcripts/resident.md,38
+US-02,دانشجوی ساکن,transcripts/resident.md,40
+US-03,دانشجوی ساکن,transcripts/resident.md,38
+US-03,دانشجوی ساکن,transcripts/resident.md,48
+US-03,دانشجوی ساکن,transcripts/resident.md,50
+US-04,مدیر خوابگاه,transcripts/manager.md,35
+US-04,مدیر خوابگاه,transcripts/manager.md,47
+US-04,مدیر خوابگاه,transcripts/manager.md,49
+US-05,تعمیرکار,transcripts/repairman.md,36
+US-05,تعمیرکار,transcripts/repairman.md,38
+US-05,تعمیرکار,transcripts/repairman.md,40
+US-05,تعمیرکار,transcripts/repairman.md,50
+US-06,مدیر خوابگاه,transcripts/manager.md,39
+US-06,مدیر خوابگاه,transcripts/manager.md,41
+US-06,تعمیرکار,transcripts/repairman.md,38
+US-07,card,,
+US-07,مدیر خوابگاه,transcripts/manager.md,39
+US-07,مدیر خوابگاه,transcripts/manager.md,41
+US-07,مدیر خوابگاه,transcripts/manager.md,43
+US-07,تعمیرکار,transcripts/repairman.md,48
+US-07,تعمیرکار,transcripts/repairman.md,52
+US-08,دانشجوی ساکن,transcripts/resident.md,42
+US-08,دانشجوی ساکن,transcripts/resident.md,44
+US-08,تعمیرکار,transcripts/repairman.md,42
+US-08,تعمیرکار,transcripts/repairman.md,46
+US-09,تعمیرکار,transcripts/repairman.md,44
+US-10,دانشجوی ساکن,transcripts/resident.md,46
+US-11,card,,
+US-11,مدیر خوابگاه,transcripts/manager.md,37
+US-11,مدیر خوابگاه,transcripts/manager.md,45
