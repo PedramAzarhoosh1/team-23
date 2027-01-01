@@ -1,8 +1,33 @@
-# Dormitory Maintenance Requests
+# سامانهٔ ثبت و پیگیری درخواست تعمیرات خوابگاه
 
-Phase 1 documents how the team plans to develop a dormitory maintenance request and tracking system. The deliverables are in Persian.
+پروژهٔ درس مهندسی نرم‌افزار · تیم ۲۳ · دانشگاه صنعتی شریف
 
-- [Roles and responsibilities](phase1/roles.md)
-- [Initial process prediction](phase1/predictions/phase1-pre.md), [raw LLM proposal](phase1/llm-proposal.md), and [critique](phase1/critique.md)
-- [Process decision](phase1/decision.md), [workflow and approval gates](phase1/process.md), and [agent rules](phase1/AGENTS.md)
-- [Experiment prediction](phase1/predictions/experiment-pre.md), [experiment results](phase1/experiment.md), and [AI usage log](phase1/ai-log.md)
+هدف پروژه، طراحی سامانه‌ای برای ثبت درخواست تعمیرات، ارجاع به تعمیرکار، پیگیری وضعیت و کنترل هزینه‌های تعمیر خوابگاه است. این سامانه برای حدود ۴۰۰ ساکن در نظر گرفته شده و مدیر خوابگاه، تعمیرکار و دانشجوی ساکن ذی‌نفعان اصلی آن هستند. طبق کارت سناریو، هزینهٔ بالاتر از سقف تعیین‌شده نیازمند تأیید مدیر است و تغییر نیازمندی باید با نامهٔ اداری و امضای مسئول انجام شود.
+
+## اعضای تیم
+
+- پدرام آذرهوش
+- محمد مهدی امیدوار
+
+## فاز اول · فرایند توسعه
+
+در فاز اول، فرایند تکرارشونده و افزایشی با چرخه‌های چهار‌هفته‌ای، نمایش پیشرفت ماهانه و نقاط تأیید انسانی انتخاب شد.
+
+- [تصمیم فرایندی](phase1/decision.md)، [فرایند توسعه](phase1/process.md) و [قواعد کار ایجنت](phase1/AGENTS.md)
+- [پیش‌بینی فرایند](phase1/predictions/phase1-pre.md)، [پیشنهاد مدل](phase1/llm-proposal.md) و [نقد پیشنهاد](phase1/critique.md)
+- [پیش‌بینی آزمایش](phase1/predictions/experiment-pre.md)، [نتیجهٔ آزمایش](phase1/experiment.md) و [گزارش کار با ایجنت](phase1/ai-log.md)
+- [بازبینی فرایند تیم ۳۳](phase1/review-of-33.md) و [نقش‌ها و مسئولیت‌ها](phase1/roles.md)
+
+## فاز دوم · مهندسی نیازمندی‌ها
+
+در فاز دوم، خواسته‌های ذی‌نفعان از طریق مصاحبه با شخصیت‌های درس بررسی، نیازمندی‌ها مستند و آزموده، و اثر درخواست تغییر تحلیل شد.
+
+- [راهنمای اسناد فاز دوم](phase2/README.md)
+- [مشخصات نهایی نیازمندی‌ها](phase2/srs.md) و [پیش‌نویس ثابت](phase2/srs-draft.md)
+- [ماتریس ردیابی](phase2/traceability.csv) و [تصمیم اولویت‌بندی](phase2/decision.md)
+- [آزمون مشخصات](phase2/spec-test.md)، [بازرسی تیم ۳۳](phase2/inspection-of-team-33.md) و [تحلیل درخواست تغییر](phase2/ccb-cr01.md)
+- [جمع‌بندی پیش‌بینی](phase2/predictions/phase2-post.md)، [گزارش کار با ایجنت](phase2/ai-log.md) و [تقسیم نقش‌ها](phase2/roles.md)
+
+## وضعیت پروژه
+
+در مصاحبهٔ مدیر، سقف هزینهٔ هر تعمیر ۵ میلیون تومان مشخص شد و برای مبلغ بیشتر از آن، تأیید مدیر و دانشگاه لازم است. کنترل این قاعده و پیگیری درخواست‌ها مبنای دامنهٔ پیشنهادی نسخهٔ اول هستند. اسناد دو فاز در این مخزن قرار دارند؛ پیاده‌سازی نرم‌افزار هنوز آغاز نشده است.
